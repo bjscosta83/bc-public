@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
-        content="Globo Padel - Your ultimate padel tournament companion. Track matches, view stats, and follow your favorite players.">
+        content="Globo Padel - Your ultimate padel tournament companion. Live scores, match analysis, draws, rankings, player profiles and head-to-head for Premier Padel, FIP Tour and World Padel Tour.">
     <title>Globo Padel Scores - Track Padel Tournaments</title>
     <style>
         * {
@@ -153,6 +153,30 @@
             line-height: 1.8;
         }
 
+        .whats-new {
+            background: #f4f8e6;
+            border-radius: 15px;
+            padding: 30px;
+            max-width: 760px;
+            margin: 0 auto;
+        }
+
+        .whats-new h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: #6b8522;
+        }
+
+        .whats-new ul {
+            padding-left: 20px;
+            color: #555;
+            font-size: 1.05rem;
+        }
+
+        .whats-new li {
+            margin-bottom: 8px;
+        }
+
         .screenshots {
             margin-top: 60px;
         }
@@ -166,7 +190,7 @@
 
         .screenshot-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
             gap: 30px;
         }
 
@@ -248,6 +272,20 @@
             .features h2 {
                 font-size: 2rem;
             }
+
+            .feature-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .screenshot-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 15px;
+            }
+
+            .screenshot-caption {
+                padding: 10px;
+                font-size: 0.9rem;
+            }
         }
     </style>
 </head>
@@ -259,8 +297,8 @@
                 <img src="assets/icon_bg.png" alt="Globo Padel Logo">
             </div>
             <h1>Globo Padel Scores</h1>
-            <p class="tagline">Your Ultimate Padel Tournament Companion! Check the latest scores, stats, player profiles
-                and more.</p>
+            <p class="tagline">Your Ultimate Padel Tournament Companion! Live scores, draws, rankings and
+                stats from Premier Padel and the FIP Tour.</p>
             <div class="download-buttons">
                 <a href="https://play.google.com/store/apps/details?id=com.bc.bandeja_padel&pli=1" class="store-button"
                     target="_blank" rel="noopener noreferrer">
@@ -294,57 +332,102 @@
             <div class="feature-grid">
                 <div class="feature-item">
                     <h3>🎾 Live Matches</h3>
-                    <p>Follow live matches in real-time with up-to-date scores and match statistics. Never miss a moment
-                        of the action.</p>
+                    <p>Follow matches in real time, swipe between days, and jump straight to what is live or to the top seeds.</p>
                 </div>
 
                 <div class="feature-item">
-                    <h3>📊 Detailed Statistics</h3>
-                    <p>Dive deep into match analytics with comprehensive stats for every set and game. Analyze player
-                        performance.</p>
+                    <h3>📊 Match Analysis</h3>
+                    <p>Go beyond the score with win probability, point-by-point, dominance charts and full statistics on the main tours.</p>
+                </div>
+
+                <div class="feature-item">
+                    <h3>🏆 Tournaments &amp; Draws</h3>
+                    <p>Main and qualifying draws, team events with group standings, tournament stats and past champions.</p>
+                </div>
+
+                <div class="feature-item">
+                    <h3>📈 Rankings</h3>
+                    <p>Official, Race and Prizes rankings, for men and women, with prize money for the current season.</p>
                 </div>
 
                 <div class="feature-item">
                     <h3>👥 Player Profiles</h3>
-                    <p>Explore detailed player profiles with rankings, career stats, and match history. Track your
-                        favorite players' journey.</p>
+                    <p>Ranking evolution over the last 6 months, career stats, partners, biggest rivals and match history.</p>
                 </div>
 
                 <div class="feature-item">
-                    <h3>🏆 Tournament Tracking</h3>
-                    <p>Browse tournaments, view draws, and follow the competition from first round to finals. Stay
-                        updated on all the action.</p>
+                    <h3>⚔️ Versus</h3>
+                    <p>Compare any two players or pairs head-to-head, or simulate a match to see who has the edge.</p>
                 </div>
 
                 <div class="feature-item">
-                    <h3>⚔️ Head-to-Head</h3>
-                    <p>Compare players and teams with detailed head-to-head records and historical matchups. See who has
-                        the edge.</p>
+                    <h3>📅 Padel History</h3>
+                    <p>Browse past seasons year by year, including World Padel Tour tournaments from 2013 to 2023.</p>
+                </div>
+
+                <div class="feature-item">
+                    <h3>🔎 Level Filters</h3>
+                    <p>Pick exactly the circuits and levels you want to follow, from Majors and P1s to FIP Bronze.</p>
                 </div>
 
                 <div class="feature-item">
                     <h3>🌍 Multi-Language</h3>
-                    <p>Available in English, Spanish, Portuguese, French, and Italian. Enjoy the app in your preferred
-                        language.</p>
+                    <p>Available in English, Spanish, Portuguese, French and Italian.</p>
                 </div>
+            </div>
+
+            <div class="whats-new">
+                <h3>What's New in 1.7.6</h3>
+                <ul>
+                    <li><strong>World Padel Tour:</strong> tournaments from 2013 to 2023.</li>
+                    <li><strong>Year navigation:</strong> pick a year or swipe between seasons in Tournaments.</li>
+                    <li><strong>Ranking chart:</strong> each player's ranking over the last 6 months.</li>
+                    <li><strong>Prizes ranking:</strong> players ordered by this season's prize money.</li>
+                    <li><strong>New level filter:</strong> choose levels by circuit in Tournaments and Matches.</li>
+                </ul>
             </div>
 
             <div class="screenshots">
                 <h3>App Screenshots</h3>
                 <div class="screenshot-grid">
                     <div class="screenshot">
-                        <img src="assets/matches.png" alt="Matches Screen">
-                        <div class="screenshot-caption">Live Matches & Scores</div>
+                        <img src="assets/matches.png" alt="Matches screen with scores by tournament" width="828" height="1792" loading="lazy">
+                        <div class="screenshot-caption">Matches &amp; Scores</div>
                     </div>
 
                     <div class="screenshot">
-                        <img src="assets/match-stats.png" alt="Match Statistics">
-                        <div class="screenshot-caption">Detailed Match Statistics</div>
+                        <img src="assets/match-preview.png" alt="Match preview with win probability and head-to-head" width="828" height="1792" loading="lazy">
+                        <div class="screenshot-caption">Win Probability</div>
                     </div>
 
                     <div class="screenshot">
-                        <img src="assets/player-info.png" alt="Player Details">
-                        <div class="screenshot-caption">Player Profiles & Rankings</div>
+                        <img src="assets/match-analysis.png" alt="Match analysis with a dominance chart" width="828" height="1792" loading="lazy">
+                        <div class="screenshot-caption">Match Analysis</div>
+                    </div>
+
+                    <div class="screenshot">
+                        <img src="assets/tournament-draw.png" alt="Tournament draw at the quarterfinals" width="828" height="1792" loading="lazy">
+                        <div class="screenshot-caption">Tournament Draws</div>
+                    </div>
+
+                    <div class="screenshot">
+                        <img src="assets/rankings.png" alt="Official ranking list with Race and Prizes tabs" width="828" height="1792" loading="lazy">
+                        <div class="screenshot-caption">Rankings</div>
+                    </div>
+
+                    <div class="screenshot">
+                        <img src="assets/player-info.png" alt="Player profile with ranking evolution chart" width="828" height="1792" loading="lazy">
+                        <div class="screenshot-caption">Player Profiles</div>
+                    </div>
+
+                    <div class="screenshot">
+                        <img src="assets/player-partners.png" alt="Player partners with dates" width="828" height="1792" loading="lazy">
+                        <div class="screenshot-caption">Partner History</div>
+                    </div>
+
+                    <div class="screenshot">
+                        <img src="assets/versus.png" alt="Head-to-head comparison of two players" width="828" height="1792" loading="lazy">
+                        <div class="screenshot-caption">Versus</div>
                     </div>
                 </div>
             </div>
