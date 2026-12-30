@@ -4,6 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#1f2910">
     <meta name="description"
         content="Globo Padel - Your ultimate padel tournament companion. Live scores, match analysis, draws, rankings, player profiles and head-to-head for Premier Padel, FIP Tour and World Padel Tour.">
     <title>Globo Padel Scores - Track Padel Tournaments</title>
@@ -18,7 +19,11 @@
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
             line-height: 1.6;
             color: #333;
-            background: linear-gradient(135deg, #6b8522 0%, #a7db14 100%);
+            /* same dark green as the store images */
+            background:
+                radial-gradient(1100px 700px at 50% 180px, #4d6625 0%, #2f3f15 50%, transparent 100%) no-repeat,
+                linear-gradient(120deg, #1f2910, #141a0b);
+            background-color: #1a220d;
         }
 
         .container {
@@ -190,7 +195,7 @@
 
         .screenshot-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
             gap: 30px;
         }
 
@@ -282,6 +287,13 @@
                 gap: 15px;
             }
 
+            /* centre the last screenshot when it is alone on its row */
+            .screenshot:last-child:nth-child(odd) {
+                grid-column: 1 / -1;
+                width: calc(50% - 7.5px);
+                justify-self: center;
+            }
+
             .screenshot-caption {
                 padding: 10px;
                 font-size: 0.9rem;
@@ -332,7 +344,7 @@
             <div class="feature-grid">
                 <div class="feature-item">
                     <h3>🎾 Live Matches</h3>
-                    <p>Follow matches in real time, swipe between days, and jump straight to what is live or to the top seeds.</p>
+                    <p>Follow matches in real time, swipe between days, and jump straight to what is live or to your favorite players.</p>
                 </div>
 
                 <div class="feature-item">
@@ -366,8 +378,8 @@
                 </div>
 
                 <div class="feature-item">
-                    <h3>🔎 Level Filters</h3>
-                    <p>Pick exactly the circuits and levels you want to follow, from Majors and P1s to FIP Bronze.</p>
+                    <h3>⭐ Favorites</h3>
+                    <p>Star the players you love, keep them together in one list, and see only the matches they play.</p>
                 </div>
 
                 <div class="feature-item">
@@ -377,13 +389,12 @@
             </div>
 
             <div class="whats-new">
-                <h3>What's New in 1.7.6</h3>
+                <h3>What's New in 1.7.7</h3>
                 <ul>
-                    <li><strong>World Padel Tour:</strong> tournaments from 2013 to 2023.</li>
-                    <li><strong>Year navigation:</strong> pick a year or swipe between seasons in Tournaments.</li>
-                    <li><strong>Ranking chart:</strong> each player's ranking over the last 6 months.</li>
-                    <li><strong>Prizes ranking:</strong> players ordered by this season's prize money.</li>
-                    <li><strong>New level filter:</strong> choose levels by circuit in Tournaments and Matches.</li>
+                    <li><strong>Favorites:</strong> tap the star on a player in Ranking or on their page to follow them.</li>
+                    <li><strong>Favorites page:</strong> all your players in ranking order, with gender and nationality filters.</li>
+                    <li><strong>Favorites filter in Matches:</strong> show only the matches with your favorite players.</li>
+                    <li><strong>New More tab:</strong> Favorites, Versus and Settings, together in the bottom bar.</li>
                 </ul>
             </div>
 
@@ -391,8 +402,13 @@
                 <h3>App Screenshots</h3>
                 <div class="screenshot-grid">
                     <div class="screenshot">
-                        <img src="assets/matches.png" alt="Matches screen with scores by tournament" width="828" height="1792" loading="lazy">
+                        <img src="assets/matches.png" alt="Matches filtered to favorite players" width="828" height="1792" loading="lazy">
                         <div class="screenshot-caption">Matches &amp; Scores</div>
+                    </div>
+
+                    <div class="screenshot">
+                        <img src="assets/favorites.png" alt="Favorites page listing starred players" width="828" height="1792" loading="lazy">
+                        <div class="screenshot-caption">Favorites</div>
                     </div>
 
                     <div class="screenshot">
@@ -406,8 +422,8 @@
                     </div>
 
                     <div class="screenshot">
-                        <img src="assets/tournament-draw.png" alt="Tournament draw at the quarterfinals" width="828" height="1792" loading="lazy">
-                        <div class="screenshot-caption">Tournament Draws</div>
+                        <img src="assets/tournaments.png" alt="Tournaments list by month" width="828" height="1792" loading="lazy">
+                        <div class="screenshot-caption">Tournaments</div>
                     </div>
 
                     <div class="screenshot">
@@ -426,7 +442,7 @@
                     </div>
 
                     <div class="screenshot">
-                        <img src="assets/versus.png" alt="Head-to-head comparison of two players" width="828" height="1792" loading="lazy">
+                        <img src="assets/versus.png" alt="Simulated match with the win probability of each pair" width="828" height="1792" loading="lazy">
                         <div class="screenshot-caption">Versus</div>
                     </div>
                 </div>
