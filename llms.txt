@@ -1,0 +1,46 @@
+# Globo Padel
+
+> Globo Padel is a free app for following professional padel. Check live scores and draws from Premier Padel and the FIP Tour, dig into match stats and win probability, compare players head-to-head, and look back at World Padel Tour seasons from 2013 to 2023.
+
+## Download
+
+- [App Store](https://apps.apple.com/us/app/globo-padel-live-scores/id6760753715): iPhone, iOS 15.6 or later
+- [Google Play](https://play.google.com/store/apps/details?id=com.bc.bandeja_padel): Android
+
+## Features
+
+- Live padel scores
+- Match statistics and win probability
+- Tournament draws
+- Official, Race and Prizes rankings
+- Player profiles and partners
+- Head-to-head and match simulation
+- Favorite players
+- World Padel Tour history 2013-2023
+
+## Questions
+
+### What is Globo Padel?
+
+Globo Padel is a mobile app with live padel scores, tournament draws, match statistics, player rankings and profiles for men's and women's professional padel.
+
+### Which padel tournaments does it cover?
+
+Premier Padel, including Majors, P1 and P2 events, and the FIP Tour. You can also browse World Padel Tour tournaments from 2013 to 2023.
+
+### Is Globo Padel free?
+
+Yes. It is free to download on the App Store and Google Play, and it contains ads.
+
+### Can I follow my favorite padel players?
+
+Yes. Tap the star on a player to add them to your favorites, then filter the match list to see only the matches they play.
+
+### Which devices and languages are supported?
+
+iPhone with iOS 15.6 or later, and Android. The app is available in English, Spanish, Portuguese, French and Italian.
+
+## Pages
+
+- [Home](https://livescores.globopadel.org/)
+- [Privacy policy](https://livescores.globopadel.org/privacy-policy)
